@@ -32,7 +32,7 @@ Non-goals: working on curves, holding the breadboard or Wemos, fitting 5 mm LEDs
 - **LED (3 mm).** Lies on its side in a saddle cradle, dome 0.3 mm behind a 3.3 mm window. The rim sits in a pocket that sets its depth; the pocket has a flat, so the LED only fits one way round.
 - **Legs.** Straight back 3 mm from the rim (the minimum LED makers allow), bent 90° down through two 1.0 mm floor holes, trimmed 1.8 mm below the floor. A printed bending gauge makes every LED the same.
 - **Wires.** Tack-soldered to the leg tips under the floor, heat shrink on each. They run back to an open conduit groove up the cabinet's back, down into the plate slot, and out the receiver end to the breadboard with the receiver's pair.
-- **Roof.** Separate part, printed upside down. A 1 mm rim drops inside the walls; a bump on each long side clicks into a dimple. A tab rests on the LED to keep it seated. Printed at three fits (0.05, 0.10, 0.15 mm gap); keep the one that clicks.
+- **Roof.** Separate part, printed upside down. A 1 mm rim drops inside the walls; a bump on each long side clicks into a dimple. A tab rests on the LED to keep it seated. Printed at a 0.10 mm gap, two of them beside the base in one STL; 0.15 is the fallback if it jams.
 
 ## Constraints
 
@@ -50,4 +50,4 @@ All in the constants at the top of `beam_holder.py`, so changing one and rerunni
 
 ## Checked
 
-Built with manifold3d. A modeled LED sits in each cabinet with zero overlap, collides when flipped the wrong way or dropped 0.2 mm, and the beam path between windows is clear. Each roof seats with zero overlap at all three gaps.
+Built with manifold3d. A modeled LED sits in each cabinet with zero overlap, collides when flipped the wrong way or dropped 0.2 mm, and the beam path between windows is clear. The roof seats with zero overlap at 0.05, 0.10 and 0.15 mm gaps.

@@ -6,8 +6,7 @@ Two little lineside cabinets that hold the IR emitter and receiver across the tr
 
 | File | How many | Notes |
 |---|---|---|
-| `stl/beam-holder-base.stl` | 1 | Plate down, no supports. 0.2 mm layers or finer. |
-| `stl/roof-gap-0.05.stl`, `-0.10`, `-0.15` | 1 each, first time | Test fits. Print 2 of whichever clicks nicely. |
+| `stl/beam-holder.stl` | 1 | Plate with both cabinets, plus two roofs beside it. No supports, 0.2 mm layers or finer. |
 | `stl/led-bend-gauge.stl` | 1 | Flat side down. |
 
 If the floor holes or windows come out tight, open them with a pin vise (1.0 mm and 3.3 mm).
@@ -20,6 +19,8 @@ If the floor holes or windows come out tight, open them with a pin vise (1.0 mm 
 4. Tin the wire and leg tips, tack them together fast, heat shrink over each.
 5. Wires back into the conduit groove, down into the plate slot, kapton over the slot.
 6. Click the roof on.
+
+If the roofs jam, set `ROOF_GAP` to 0.15 in `beam_holder.py` and rebuild.
 
 ## Change something
 

@@ -153,11 +153,19 @@ def write_stl(m, path):
     print(f"{path.name}: {len(t)} triangles, {bb[0]:.1f} x {bb[1]:.1f} x {bb[2]:.1f} mm, genus {m.genus()}")
 
 
+ROOF_GAP = 0.10  # most FDM PLA prints click at this; try 0.15 if it jams
+
+
+def plate_set():
+    """Base plus two roofs beside it, one print."""
+    r = roof(ROOF_GAP).translate([0, 0, 0.4])
+    x = PLATE_X + 3 + W / 2 + CAP_OVER
+    return base() + r.translate([x, -16, 0]) + r.translate([x, 2, 0])
+
+
 def main():
     OUT.mkdir(exist_ok=True)
-    write_stl(base(), OUT / "beam-holder-base.stl")
-    for gap in (0.05, 0.10, 0.15):
-        write_stl(roof(gap), OUT / f"roof-gap-{gap:.2f}.stl")
+    write_stl(plate_set(), OUT / "beam-holder.stl")
     write_stl(gauge(), OUT / "led-bend-gauge.stl")
 
 
