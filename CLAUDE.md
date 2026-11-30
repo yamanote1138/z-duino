@@ -61,6 +61,7 @@ Both run in CI. Code touching real hardware I/O (pins, WiFi/sockets) isn't unit-
 - `docs/LITTLEFS.md` — LittleFS flash layout & mklittlefs parameters
 - `docs/ARCHITECTURE.md` — what runs where, authority and safety rules, configuration map
 - `tools/train/` — Mac-side toolchain (see its README)
+- `hardware/beam-holder/` — 3D-printed IR beam holder: `beam_holder.py` builds the STLs (`uv run hardware/beam-holder/beam_holder.py`)
 
 ## Dependencies
 - Firmware (PlatformIO, `espressif8266` platform): ArduinoJson, WebSockets — declared in `platformio.ini`, resolved automatically
