@@ -7,15 +7,14 @@ Two little lineside cabinets that hold the IR emitter and receiver across the tr
 | File | How many | Notes |
 |---|---|---|
 | `stl/beam-holder.stl` | 1 | Plate with both cabinets, plus two roofs beside it. No supports, 0.2 mm layers or finer. |
-| `stl/led-bend-gauge.stl` | 1 | Flat side down. |
 
 If the floor holes or windows come out tight, open them with a pin vise (1.0 mm and 3.3 mm).
 
 ## Fit an LED
 
-1. Lay it in the gauge, rim against the stop, flat facing the side the cradle's flat is on.
-2. Bend both legs down over the edge, then trim them flush with the bottom of the gauge.
-3. Drop it into the cabinet, legs through the floor holes.
+1. **Bend.** Mark both legs 3 mm behind the back of the rim. Grip them there with needle-nose pliers, jaws on the rim side of the mark, and bend both legs 90° the same way, so they stay side by side. Don't bend any closer to the rim: the epoxy seal can crack.
+2. **Clip.** Clip both legs 7 mm below the bend, measured from the outside of the bend. With the LED in the cabinet, that leaves about 1.8 mm of leg under the floor to solder to.
+3. **Fit.** Drop it into the cabinet with the rim's flat on the side where the cradle pocket is flat; it won't seat the other way. Legs go through the floor holes.
 4. Tin the wire and leg tips, tack them together fast, heat shrink over each.
 5. Wires back into the conduit groove, down into the plate slot, kapton over the slot.
 6. Click the roof on.

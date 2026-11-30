@@ -30,7 +30,7 @@ Non-goals: working on curves, holding the breadboard or Wemos, fitting 5 mm LEDs
 - **Cabinets.** Printed in one piece with the plate. 6 mm along the track, 10.5 mm deep, on four 1.2 mm legs, walls 0.8 mm. Fronts sit 10 mm from the track center (the roadbed is 16 mm wide and the user says nothing on the loco is wider). Receiver is the emitter turned 180°.
 - **Beam.** 15.3 mm above the table: 0.8 plate + 6 mm roadbed to railhead + 8.5 mm above the railhead.
 - **LED (3 mm).** Lies on its side in a saddle cradle, dome 0.3 mm behind a 3.3 mm window. The rim sits in a pocket that sets its depth; the pocket has a flat, so the LED only fits one way round.
-- **Legs.** Straight back 3 mm from the rim (the minimum LED makers allow), bent 90° down through two 1.0 mm floor holes, trimmed 1.8 mm below the floor. A printed bending gauge makes every LED the same.
+- **Legs.** Straight back 3 mm from the rim (the minimum LED makers allow), bent 90° down through two 1.0 mm floor holes, clipped 7 mm below the bend so 1.8 mm pokes out under the floor. Bend and clip by hand with pliers, using the README instructions; no gauge.
 - **Wires.** Tack-soldered to the leg tips under the floor, heat shrink on each. They run back to an open conduit groove up the cabinet's back, down into the plate slot, and out the receiver end to the breadboard with the receiver's pair.
 - **Roof.** Separate part, printed upside down. A 1 mm rim drops inside the walls; a bump on each long side clicks into a dimple. A tab rests on the LED to keep it seated. Printed at a 0.10 mm gap, two of them beside the base in one STL; 0.15 is the fallback if it jams.
 

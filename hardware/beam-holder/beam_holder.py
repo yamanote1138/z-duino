@@ -125,16 +125,6 @@ def roof(gap):
     return union([cap, rim, tab] + bumps)
 
 
-def gauge():
-    """Bending gauge: LED in the groove, rim on the stop, bend legs over the edge, trim flush with the bottom."""
-    h = AX - LEG_TIP
-    g = box(-RIM_BACK - 1.5, BEND, -4, 4, 0, h)
-    body = Manifold.cylinder(LED_LEN + 2, BODY_R + 0.1, BODY_R + 0.1, SEG).rotate([0, 90, 0]).translate([-RIM_BACK - 2, 0, h])
-    rim = Manifold.cylinder(RIM_T + 0.1, RIM_R + 0.1, RIM_R + 0.1, SEG).rotate([0, 90, 0]).translate([-RIM_T - 0.05, 0, h])
-    ledge = box(0.05, BEND + 1, -4.1, 4.1, h - 0.25, h + 1)
-    return g - body - rim - ledge
-
-
 def write_stl(m, path):
     mesh = m.to_mesh()
     v = np.asarray(mesh.vert_properties)[:, :3]
@@ -166,7 +156,6 @@ def plate_set():
 def main():
     OUT.mkdir(exist_ok=True)
     write_stl(plate_set(), OUT / "beam-holder.stl")
-    write_stl(gauge(), OUT / "led-bend-gauge.stl")
 
 
 if __name__ == "__main__":
